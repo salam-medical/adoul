@@ -34,7 +34,7 @@ faqGroups:
       - question: "What will my conversion cost?"
         answer: "A reliable figure only becomes possible once the existing building is known and what you want to do is settled. Existing buildings often hold surprises – damp, hazardous materials, or a structure that doesn't match the records. That's why we work with cost estimates that get more precise with every planning phase, and we build in a buffer for the unforeseen."
       - question: "Are there grants available for renovation?"
-        answer: "For energy-efficient renovation, there are often funding programmes from the federal government, the states or local authorities. The conditions change regularly, and many programmes have to be applied for before you place an order. So clarify the funding question before commissioning the work, not after. From 2027, we'll offer energy consulting and funding advice, planning your renovation from a single source, including the right funding. You can already book appointments for 2027 with us now."
+        answer: "For energy-efficient renovation, there are often funding programmes from the federal government, the states or local authorities. The conditions change regularly, and many programmes have to be applied for before you place an order. So clarify the funding question before commissioning the work, not after. With our energy consulting for residential buildings, we check suitable funding programmes right at the start and plan your renovation from a single source."
   - title: "Working Together"
     items:
       - question: "Do I have to commission you for the whole project?"

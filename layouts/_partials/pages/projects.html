@@ -24,18 +24,7 @@
   </a>
   {{ end }}
 
-  {{ with where .Pages "Params.template" "referenzen" }}
-  {{ $ref := index . 0 }}
-  <a class="project-card reveal" href="{{ $ref.RelPermalink }}" style="transition-delay:120ms">
-    <div class="project-card-media"><img src="{{ "img/sketch-2.jpg" | relURL }}" alt="{{ $ref.Title }}" loading="lazy"></div>
-    <div class="project-card-body">
-      <h3>{{ $ref.Title }}</h3>
-      <span class="card-link">{{ i18n "viewReferences" }} →</span>
-    </div>
-  </a>
-  {{ end }}
-
-  <div class="project-card coming reveal" style="transition-delay:240ms">
+  <div class="project-card coming reveal" style="transition-delay:120ms">
     <div class="project-card-media"><img src="{{ "img/sketch-4.jpg" | relURL }}" alt="" loading="lazy"></div>
     <div class="project-card-body">
       <h3>…</h3>
@@ -43,5 +32,27 @@
     </div>
   </div>
 </section>
+
+{{ with .Params.references }}
+<section class="reference-list" id="referenzen">
+  <div class="section-head reveal">
+    <h2>{{ $.Params.referencesTitle }}</h2>
+    {{ with $.Params.referencesIntro }}<p class="section-sub">{{ . }}</p>{{ end }}
+  </div>
+  {{ range $i, $r := . }}
+  <div class="reference-item reveal" style="transition-delay:{{ mul $i 80 }}ms">
+    <div class="reference-main">
+      <h3>{{ $r.name }}</h3>
+      <p>{{ $r.description }}</p>
+    </div>
+    <div class="reference-meta">
+      <p><span>{{ i18n "referenceScope" }}</span>{{ $r.scope }}</p>
+      <p><span>{{ i18n "referenceClient" }}</span>{{ $r.client }}</p>
+      <p><span>{{ i18n "referencePeriod" }}</span>{{ $r.period }}</p>
+    </div>
+  </div>
+  {{ end }}
+</section>
+{{ end }}
 
 {{ partial "cta.html" . }}

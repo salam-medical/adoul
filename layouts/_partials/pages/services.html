@@ -24,11 +24,33 @@
   </div>
 </section>
 
+{{ with .Params.special }}
+<section class="special-services" id="sonderleistungen">
+  <div class="section-head reveal">
+    {{ with $.Params.specialEyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    <h2>{{ $.Params.specialTitle }}</h2>
+    {{ with $.Params.specialIntro }}<p class="section-sub">{{ . }}</p>{{ end }}
+  </div>
+  {{ range . }}
+  <article class="special reveal">
+    <div class="special-head">
+      {{ with .label }}<span class="special-label">{{ . }}</span>{{ end }}
+      <h3>{{ .title }}</h3>
+    </div>
+    <div class="special-text">{{ .text | markdownify }}</div>
+  </article>
+  {{ end }}
+</section>
+{{ end }}
+
 <section class="typical split">
   <div class="split-text reveal">
     <h2>{{ .Params.typicalTitle }}</h2>
+    {{ with .Params.typicalIntro }}<p class="typical-intro">{{ . }}</p>{{ end }}
     <ul class="checklist">
-      {{ range .Params.typical }}<li>{{ . }}</li>{{ end }}
+      {{ range .Params.typical }}
+      {{ if reflect.IsMap . }}<li><strong>{{ .title }}</strong>{{ with .text }}<span>{{ . }}</span>{{ end }}</li>{{ else }}<li>{{ . }}</li>{{ end }}
+      {{ end }}
     </ul>
     <p class="note">{{ .Params.typicalNote }}</p>
   </div>

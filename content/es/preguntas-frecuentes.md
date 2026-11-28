@@ -34,7 +34,7 @@ faqGroups:
       - question: "¿Cuánto cuesta mi reforma?"
         answer: "Una cifra seria solo se puede dar cuando se conoce el estado del inmueble y está decidido qué quiere hacer. En los edificios existentes suele haber sorpresas, como humedad, materiales contaminantes o una estructura que no coincide con la documentación. Por eso trabajamos con estimaciones de costes que se precisan con cada fase de planificación, y reservamos un margen para lo imprevisto."
       - question: "¿Hay subvenciones para la rehabilitación?"
-        answer: "Para la rehabilitación energética suele haber programas de ayudas del Estado, de los estados federados o de los municipios. Las condiciones cambian con regularidad, y muchos programas deben solicitarse antes de encargar la obra. Por eso conviene aclarar el tema de las subvenciones antes del encargo, no después. A partir de 2027 ofreceremos asesoría energética y asesoría sobre subvenciones, y planificaremos su rehabilitación de forma integral, incluida la ayuda adecuada. Ya puede concertar citas para 2027 con nosotros."
+        answer: "Para la rehabilitación energética suele haber programas de ayudas del Estado, de los estados federados o de los municipios. Las condiciones cambian con regularidad, y muchos programas deben solicitarse antes de encargar la obra. Por eso conviene aclarar el tema de las subvenciones antes del encargo, no después. Con nuestra asesoría energética para edificios residenciales revisamos desde el principio los programas de ayudas adecuados y planificamos su rehabilitación de forma integral."
   - title: "Colaboración"
     items:
       - question: "¿Tengo que contratarles para todo el proyecto?"

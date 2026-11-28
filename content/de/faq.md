@@ -34,7 +34,7 @@ faqGroups:
       - question: "Was kostet mein Umbau?"
         answer: "Eine seriöse Zahl gibt es erst, wenn der Bestand bekannt ist und feststeht, was Sie umsetzen möchten. Im Bestand stecken oft Überraschungen, etwa Feuchtigkeit, Schadstoffe oder eine Statik, die nicht den Unterlagen entspricht. Wir arbeiten deshalb mit Kostenschätzungen, die mit jeder Planungsphase genauer werden, und planen einen Puffer für Unvorhergesehenes ein."
       - question: "Gibt es Fördermittel für die Sanierung?"
-        answer: "Für die energetische Sanierung gibt es häufig Förderprogramme des Bundes, der Länder oder der Kommunen. Die Bedingungen ändern sich regelmäßig, und viele Programme müssen beantragt werden, bevor Sie einen Auftrag vergeben. Klären Sie das Thema Förderung deshalb vor der Beauftragung, nicht danach. Ab 2027 bieten wir Energieberatung und Fördermittelberatung an und planen Ihre Sanierung dann aus einer Hand, einschließlich der passenden Förderung. Termine für 2027 können Sie schon jetzt mit uns vereinbaren."
+        answer: "Für die energetische Sanierung gibt es häufig Förderprogramme des Bundes, der Länder oder der Kommunen. Die Bedingungen ändern sich regelmäßig, und viele Programme müssen beantragt werden, bevor Sie einen Auftrag vergeben. Klären Sie das Thema Förderung deshalb vor der Beauftragung, nicht danach. Mit unserer Energieberatung für Wohngebäude prüfen wir passende Förderprogramme gleich zu Beginn und planen Ihre Sanierung aus einer Hand."
   - title: "Zusammenarbeit"
     items:
       - question: "Muss ich Sie für das ganze Projekt beauftragen?"

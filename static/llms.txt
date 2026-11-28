@@ -5,11 +5,11 @@
 alma:s Architekten (Lopez Jibrel PartGmbB) ist ein Architekturbüro mit Sitz in Frankfurt am Main. Der Fokus liegt auf der Entwicklung von Bestandsimmobilien und Neubauprojekten im Rhein-Main-Gebiet – von der Potenzialanalyse über Planung und Genehmigung bis zur Bauleitung. Typische Projekte: Umbau von Ein- und Mehrfamilienhäusern, Dachgeschossausbauten, Nutzungsänderungen, energetische Sanierung sowie Umbau von Arztpraxen, Kanzleien und kleineren Gewerbeflächen.
 
 ## Leistungen
-- [Leistungen](https://www.almas-architekten.de/leistungen/): Potenzialanalysen & Machbarkeitsstudien, Neubauplanung, Nutzungsänderung & individuelle Nutzungskonzepte, Umbau & energetische Sanierung, architektonische Neugestaltung.
+- [Leistungen](https://www.almas-architekten.de/leistungen/): Potenzialanalysen & Machbarkeitsstudien, Neubauplanung, Nutzungsänderung & individuelle Nutzungskonzepte, Umbau & energetische Sanierung, architektonische Neugestaltung. Sonderleistungen: Energieberatung für Wohngebäude, Passivhaus-Planung (zertifizierte Passivhaus-Planer), Projektsteuerung für Bauherren.
 
 ## Projekte
 - [Projekte](https://www.almas-architekten.de/projekte/): Übersicht realisierter und laufender Projekte in Frankfurt, dem Rhein-Main-Gebiet und international.
-- [Referenzen](https://www.almas-architekten.de/projekte/referenzen/): Weitere Referenzprojekte mit Leistungsphasen, Auftraggeber und Bearbeitungszeitraum.
+- [Referenzen](https://www.almas-architekten.de/projekte/#referenzen): Weitere Referenzprojekte mit Projektumfang, Auftraggeber und Bearbeitungszeitraum.
 
 ## Über uns
 - [Über uns](https://www.almas-architekten.de/ueber-uns/): Team, Ansatz und Philosophie von alma:s Architekten.

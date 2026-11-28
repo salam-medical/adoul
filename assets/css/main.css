@@ -362,9 +362,19 @@ h2 em, h1 em { font-style: italic; }
 .service h3 { margin-bottom: .8rem; }
 .service p { color: var(--ink-soft); font-size: .98rem; }
 .checklist { list-style: none; margin-top: 1.4rem; }
-.checklist li { padding: .7rem 0 .7rem 2rem; position: relative; border-bottom: 1px solid var(--cream-2); }
-.checklist li::before { content: "◆"; position: absolute; left: 0; color: var(--accent); font-size: .7rem; top: 1.1rem; }
+.checklist li { padding-block: .7rem; padding-inline: 2rem 0; position: relative; border-bottom: 1px solid var(--cream-2); }
+.checklist li::before { content: "◆"; position: absolute; inset-inline-start: 0; color: var(--accent); font-size: .7rem; top: 1.1rem; }
+.typical-intro { color: var(--ink-soft); margin-top: 1rem; }
+.checklist li strong { display: block; font-weight: 500; }
+.checklist li span { display: block; color: var(--ink-soft); font-size: .92rem; margin-top: .25rem; }
 .note { margin-top: 1.4rem; color: var(--ink-soft); font-style: italic; }
+.special-services { max-width: var(--maxw); margin: 0 auto clamp(4rem, 8vw, 6rem); padding: 0 var(--pad); }
+.special { display: grid; grid-template-columns: 1fr 1.8fr; gap: 1.4rem 3rem; padding: 2.6rem 0; border-top: 1px solid var(--taupe); }
+.special:last-child { border-bottom: 1px solid var(--taupe); }
+.special-label { display: inline-block; font-family: var(--sans); text-transform: uppercase; letter-spacing: .14em; font-size: .68rem; color: var(--accent); margin-bottom: .6rem; }
+.special-head h3 { font-family: var(--serif); font-size: 1.6rem; line-height: 1.25; }
+.special-text p { color: var(--ink-soft); }
+.special-text p + p { margin-top: 1rem; }
 
 /* ---------- timeline ---------- */
 .timeline { max-width: 860px; margin: 0 auto; padding: 0 var(--pad); list-style: none; position: relative; }
@@ -670,7 +680,7 @@ a.project-card:hover .project-card-media img { transform: scale(1.06); }
   .split.alt .split-media { order: 0; }
   .split.alt .split-text { order: 1; }
   .cards, .projects-grid, .team-grid, .services-grid { grid-template-columns: 1fr; }
-  .reference-item { grid-template-columns: 1fr; }
+  .reference-item, .special { grid-template-columns: 1fr; }
   .gallery-grid, .gallery-grid.plans { grid-template-columns: 1fr; }
 
 }

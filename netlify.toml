@@ -39,3 +39,24 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+
+# Referenzen-Liste ist seit Nov. 2026 Teil der Projekte-Seite
+[[redirects]]
+  from = "/projekte/referenzen/*"
+  to = "/projekte/#referenzen"
+  status = 301
+
+[[redirects]]
+  from = "/en/projects/references/*"
+  to = "/en/projects/#referenzen"
+  status = 301
+
+[[redirects]]
+  from = "/es/proyectos/referencias/*"
+  to = "/es/proyectos/#referenzen"
+  status = 301
+
+[[redirects]]
+  from = "/ar/projects/references/*"
+  to = "/ar/projects/#referenzen"
+  status = 301

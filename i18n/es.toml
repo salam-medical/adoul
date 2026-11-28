@@ -25,9 +25,6 @@ other = "Ver proyecto"
 [allProjects]
 other = "Todos los proyectos"
 
-[viewReferences]
-other = "Ver más referencias"
-
 [referenceScope]
 other = "Alcance del proyecto"
 
