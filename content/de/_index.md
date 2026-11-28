@@ -1,6 +1,6 @@
 ---
 title: "alma:s Architekten – Architekturbüro in Frankfurt am Main"
-description: "Architekturbüro in Frankfurt am Main: Bauen im Bestand, Umbau, Sanierung und Neubau. Von der ersten Idee bis zur schlüsselfertigen Übergabe."
+description: "Architekturbüro in Frankfurt am Main: Umbau, Sanierung und Neubau – mit Energieberatung, Passivhaus-Planung und Projektsteuerung für Bauherren."
 translationKey: home
 heroTaglines:
   - "Lasst uns gemeinsam bauen."

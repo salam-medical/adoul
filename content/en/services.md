@@ -1,5 +1,5 @@
 ---
-description: "Services by alma:s Architekten in Frankfurt am Main: conversion, change of use, renovation and new-build – consultation, design, permits, site supervision."
+description: "Architect in Frankfurt: conversion, renovation, new-build, energy consulting for new and existing homes, Passive House design and project management."
 title: "Services"
 translationKey: services
 template: services
@@ -35,6 +35,8 @@ special:
       We survey your building on site: building envelope, windows, roof, basement and building services. From this we determine its current energy performance and show where energy is being lost. We then develop sensible measures and put them in an order that works technically and can be planned financially – as a complete renovation or in individual steps over several years.
 
       For each measure you receive an estimate of costs, potential savings and possible funding programmes. Because many funding programmes have to be applied for before contracts are awarded, we address this right at the start.
+
+      We also advise on new buildings from the outset: we develop the energy concept alongside the design and coordinate the building envelope, building services and possible funding – so that your building is efficient from day one.
 
       The advantage for you: advice and design come from a single source. What we recommend in the energy consultation, we as architects also put into practice in the design – from the building permit application to site supervision.
   - title: "Passive House design"

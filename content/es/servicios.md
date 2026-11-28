@@ -1,7 +1,7 @@
 ---
 title: "Servicios"
 translationKey: services
-description: "Servicios de alma:s Architekten en Fráncfort del Meno: reforma, cambio de uso, rehabilitación y obra nueva – asesoramiento, planificación y licencias."
+description: "Arquitectos en Fráncfort: reforma, rehabilitación, obra nueva, asesoría energética, proyectos Passivhaus para obra nueva y existente y gestión de proyectos."
 template: services
 url: /es/servicios/
 banner: "/img/consultation.jpg"
@@ -35,6 +35,8 @@ special:
       Inspeccionamos tu edificio in situ: envolvente, ventanas, cubierta, sótano e instalaciones. A partir de ahí determinamos su estado energético actual y mostramos dónde se pierde energía. Después desarrollamos medidas razonables y las ordenamos de forma que encajen técnicamente y se puedan planificar económicamente, ya sea como rehabilitación integral o por etapas a lo largo de varios años.
 
       Para cada medida recibes una estimación de costes, del potencial de ahorro y de los posibles programas de ayudas. Como muchas ayudas deben solicitarse antes de adjudicar los trabajos, abordamos este tema desde el principio.
+
+      También te asesoramos en obra nueva desde el principio: desarrollamos el concepto energético en paralelo al proyecto y coordinamos envolvente, instalaciones y posibles ayudas, para que tu edificio sea eficiente desde el primer día.
 
       La ventaja para ti: asesoramiento y proyecto de una sola mano. Lo que recomendamos en la asesoría energética lo desarrollamos también como arquitectos, desde la solicitud de licencia hasta la dirección de obra.
   - title: "Proyectos Passivhaus"

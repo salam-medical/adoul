@@ -1,6 +1,6 @@
 ---
 title: "alma:s Architekten – Estudio de arquitectura en Fráncfort del Meno"
-description: "Estudio de arquitectura en Fráncfort del Meno: construcción en edificios existentes, reforma, rehabilitación y obra nueva. De la primera idea a la entrega."
+description: "Estudio de arquitectura en Fráncfort: reforma, rehabilitación y obra nueva, con asesoría energética, proyectos Passivhaus y gestión de proyectos."
 translationKey: home
 heroTaglines:
   - "Construyamos juntos."

@@ -1,5 +1,5 @@
 ---
-description: "Leistungen von alma:s Architekten in Frankfurt am Main: Umbau, Nutzungsänderung, Sanierung und Neubau – Beratung, Planung, Genehmigung, Bauleitung."
+description: "Architekt in Frankfurt: Umbau, Sanierung, Neubau, Energieberatung für Neubau und Sanierung, Passivhaus-Planung für Neubau und Bestand, Projektsteuerung."
 title: "Leistungen"
 translationKey: services
 template: services
@@ -35,6 +35,8 @@ special:
       Wir nehmen Ihr Gebäude vor Ort auf: Gebäudehülle, Fenster, Dach, Keller und Anlagentechnik. Daraus ermitteln wir den energetischen Ist-Zustand und zeigen, wo Energie verloren geht. Anschließend entwickeln wir sinnvolle Maßnahmen und bringen sie in eine Reihenfolge, die technisch zusammenpasst und sich finanziell planen lässt – als Gesamtsanierung oder in einzelnen Schritten über mehrere Jahre.
 
       Zu jeder Maßnahme erhalten Sie eine Einschätzung von Kosten, Einsparpotenzial und möglichen Förderprogrammen. Weil viele Förderungen beantragt werden müssen, bevor Aufträge vergeben werden, klären wir dieses Thema gleich zu Beginn.
+
+      Auch bei Neubauten beraten wir von Anfang an: Wir entwickeln das energetische Konzept parallel zum Entwurf und stimmen Gebäudehülle, Haustechnik und mögliche Förderungen aufeinander ab – damit Ihr Gebäude von Beginn an effizient ist.
 
       Der Vorteil für Sie: Beratung und Planung kommen aus einer Hand. Was wir in der Energieberatung empfehlen, setzen wir als Architekt:innen auch planerisch um – vom Bauantrag bis zur Bauüberwachung.
   - title: "Passivhaus-Planung"

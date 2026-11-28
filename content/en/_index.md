@@ -1,6 +1,6 @@
 ---
 title: "alma:s Architekten – Architecture Studio in Frankfurt am Main"
-description: "Architecture studio in Frankfurt am Main: building within existing structures, conversion, renovation and new construction."
+description: "Architecture studio in Frankfurt am Main: conversion, renovation and new-build – with energy consulting, Passive House design and project management."
 translationKey: home
 heroTaglines:
   - "Let's build together."

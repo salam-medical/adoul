@@ -45,7 +45,31 @@
 <meta name="twitter:title" content="{{ $title }}">
 <meta name="twitter:description" content="{{ $desc }}">
 <meta name="twitter:image" content="{{ $ogImage }}">
+{{- $servicesPage := index (where site.RegularPages "Params.translationKey" "services") 0 }}
+{{- $areaServed := slice
+    (dict "@type" "City" "name" "Frankfurt am Main")
+    (dict "@type" "City" "name" "Wiesbaden")
+    (dict "@type" "City" "name" "Mainz")
+    (dict "@type" "City" "name" "Darmstadt")
+    (dict "@type" "City" "name" "Bad Homburg")
+    (dict "@type" "City" "name" "Königstein im Taunus")
+    (dict "@type" "City" "name" "Kronberg im Taunus")
+    (dict "@type" "City" "name" "Eschborn")
+    (dict "@type" "City" "name" "Offenbach am Main")
+    (dict "@type" "City" "name" "Langen")
+    (dict "@type" "AdministrativeArea" "name" "Rhein-Main-Gebiet") }}
+{{- $serviceItems := slice }}
+{{- with $servicesPage }}
+{{- range .Params.services }}
+{{- $serviceItems = $serviceItems | append (dict "@type" "Service" "name" .title "description" .text) }}
+{{- end }}
+{{- range .Params.special }}
+{{- $serviceItems = $serviceItems | append (dict "@type" "Service" "name" .title "description" (index (split (trim .text "\n") "\n\n") 0)) }}
+{{- end }}
+{{- end }}
 {{- if .IsHome }}
+{{- $offers := slice }}
+{{- range $serviceItems }}{{ $offers = $offers | append (dict "@type" "Offer" "itemOffered" .) }}{{ end }}
 {{- $schema := dict
   "@context" "https://schema.org"
   "@type" "LocalBusiness"
@@ -66,29 +90,21 @@
     "postalCode" site.Params.postalCode
     "addressLocality" site.Params.locality
     "addressCountry" "DE")
-  "areaServed" (slice
-    (dict "@type" "City" "name" "Frankfurt am Main")
-    (dict "@type" "City" "name" "Wiesbaden")
-    (dict "@type" "City" "name" "Mainz")
-    (dict "@type" "City" "name" "Darmstadt")
-    (dict "@type" "City" "name" "Bad Homburg")
-    (dict "@type" "City" "name" "Königstein im Taunus")
-    (dict "@type" "City" "name" "Kronberg im Taunus")
-    (dict "@type" "City" "name" "Eschborn")
-    (dict "@type" "City" "name" "Offenbach am Main")
-    (dict "@type" "City" "name" "Langen")
-    (dict "@type" "AdministrativeArea" "name" "Rhein-Main-Gebiet"))
+  "areaServed" $areaServed
   "knowsAbout" (slice
     "Architektur" "Bauen im Bestand" "Umbau" "Anbau" "Sanierung" "Neubau" "Investorenprojekte"
     "Nutzungsänderung" "Machbarkeitsstudie" "Entwurfsplanung" "Genehmigungsplanung"
-    "Ausführungsplanung" "Ausschreibung" "Baugenehmigung" "Bauleitung" "Projektsteuerung"
-    "Potenzialanalysen" "Energieberatung" "Energetische Sanierung" "Nachhaltiges Bauen" "Passivhaus"
+    "Ausführungsplanung" "Ausschreibung" "Baugenehmigung" "Bauleitung" "Projektsteuerung" "Projektsteuerung für Bauherren"
+    "Potenzialanalysen" "Energieberatung" "Energieberatung Neubau" "Energieberatung Sanierung" "Energetische Sanierung" "Nachhaltiges Bauen" "Passivhaus" "Passivhaus Neubau" "Passivhaus Sanierung"
     "Barrierefreies Bauen" "Denkmalschutz" "Innenarchitektur" "Interior Design")
   "keywords" (slice
     "Einfamilienhäuser" "Mehrfamilienhäuser" "Dachgeschossausbau" "Aufstockung" "Altbau"
     "Arztpraxen" "Kanzleien" "Gewerbeflächen" "Garage" "Wintergarten" "Wohnraumerweiterung")
   "sameAs" (slice site.Params.instagram site.Params.linkedin site.Params.facebook)
 }}
+{{- with $offers }}
+{{- $schema = merge $schema (dict "hasOfferCatalog" (dict "@type" "OfferCatalog" "name" $servicesPage.Title "itemListElement" .)) }}
+{{- end }}
 <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
 {{- end }}
 {{- if and (not .IsHome) (eq .Params.template "project") }}
@@ -99,6 +115,16 @@
 }}
 {{- $breadcrumb := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs }}
 <script type="application/ld+json">{{ $breadcrumb | jsonify | safeJS }}</script>
+{{- end }}
+{{- if and (eq .Params.template "services") $serviceItems }}
+{{- $graph := slice }}
+{{- range $serviceItems }}
+{{- $graph = $graph | append (merge . (dict
+  "provider" (dict "@id" (printf "%s#business" site.Home.Permalink))
+  "areaServed" $areaServed
+  "url" $.Permalink)) }}
+{{- end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
 {{- end }}
 {{- with .Params.faqGroups }}
 {{- $mainEntity := slice }}
