@@ -30,7 +30,7 @@ references:
     client: "Cliente privado"
     period: "2026"
   - name: "Q11"
-    description: "Renovación y modernización de un edificio residencial de tres plantas."
+    description: "Renovación y modernización de un edificio residencial de tres plantas, Ammán, Jordania."
     scope: "Planificación de diseño y de ejecución"
     client: "Cliente privado"
     period: "2026"

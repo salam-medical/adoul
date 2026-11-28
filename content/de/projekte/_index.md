@@ -30,7 +30,7 @@ references:
     client: "Privater Bauherr"
     period: "2026"
   - name: "Q11"
-    description: "Renovierung und Modernisierung eines dreigeschossigen Wohngebäudes."
+    description: "Renovierung und Modernisierung eines dreigeschossigen Wohngebäudes, Amman, Jordanien."
     scope: "Entwurfs- und Ausführungsplanung"
     client: "Privater Bauherr"
     period: "2026"
