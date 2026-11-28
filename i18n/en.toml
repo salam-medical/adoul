@@ -176,8 +176,11 @@ other = "Cookie settings"
 [cookiePrivacyLink]
 other = "privacy policy"
 
-[w278Teaser]
-other = "Conversion of a 1970s apartment – kitchen, dining and living area were merged into one open, flowing living space."
+[moreReferences]
+other = "Further references"
+
+[allReferences]
+other = "View all references"
 
 [copyright]
 other = "© alma:s Architekten"

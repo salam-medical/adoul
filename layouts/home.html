@@ -78,16 +78,16 @@
   <h2 class="brand-line">{{ i18n "brandLine" }}</h2>
 </section>
 
-{{ $proj := first 1 (where site.RegularPages "Params.template" "project") }}
-{{ range $proj }}
-<section class="featured split alt">
+{{ $projects := where site.RegularPages "Params.template" "project" }}
+{{ range $i, $p := first 3 $projects }}
+<section class="featured split{{ if eq (mod $i 2) 0 }} alt{{ end }}">
   <div class="split-media reveal">
     <a href="{{ .RelPermalink }}"><img src="{{ .Params.cover | relURL }}" alt="{{ .Title }}" loading="lazy"></a>
   </div>
   <div class="split-text reveal">
     <p class="eyebrow">{{ i18n "featuredProject" }}</p>
-    <h2>{{ .Title }} <em>– {{ index (.Params.facts) 3 "value" }}</em></h2>
-    <p class="lead">{{ i18n "w278Teaser" }}</p>
+    <h2>{{ .Title }}{{ with index .Params.facts 3 }} <em>– {{ .value }}</em>{{ end }}</h2>
+    <p class="lead">{{ .Params.teaser | default .Params.subtitle }}</p>
     <ul class="facts-inline">
       {{ range first 3 .Params.facts }}
       <li><span>{{ .label }}</span>{{ .value }}</li>
@@ -96,6 +96,33 @@
     <a class="btn" href="{{ .RelPermalink }}">{{ i18n "viewProject" }}</a>
   </div>
 </section>
+{{ end }}
+
+{{ with index (where site.Pages "Params.translationKey" "projects") 0 }}
+{{ $projectsPage := . }}
+{{ $titles := slice }}{{ range $projects }}{{ $titles = $titles | append .Title }}{{ end }}
+{{ $refs := slice }}{{ range .Params.references }}{{ if not (in $titles .name) }}{{ $refs = $refs | append . }}{{ end }}{{ end }}
+{{ with first 3 $refs }}
+<section class="home-refs">
+  <div class="section-head reveal">
+    <p class="eyebrow">{{ $projectsPage.Params.referencesTitle }}</p>
+    <h2>{{ i18n "moreReferences" }}</h2>
+  </div>
+  <div class="home-refs-grid">
+    {{ range $i, $r := . }}
+    <article class="home-ref reveal" style="transition-delay:{{ mul $i 100 }}ms">
+      <h3>{{ $r.name }}</h3>
+      <p>{{ $r.description }}</p>
+      <ul class="facts-inline small">
+        <li><span>{{ i18n "referenceScope" }}</span>{{ $r.scope }}</li>
+        <li><span>{{ i18n "referencePeriod" }}</span>{{ $r.period }}</li>
+      </ul>
+    </article>
+    {{ end }}
+  </div>
+  <p class="home-refs-cta reveal"><a class="btn btn-ghost" href="{{ $projectsPage.RelPermalink }}#referenzen">{{ i18n "allReferences" }}</a></p>
+</section>
+{{ end }}
 {{ end }}
 
 <section class="process reveal">

@@ -176,8 +176,11 @@ other = "Cookie-Einstellungen"
 [cookiePrivacyLink]
 other = "Datenschutzerklärung"
 
-[w278Teaser]
-other = "Wohnungsumbau einer Wohnung aus den 1970er Jahren – Küche, Essbereich und Wohnzimmer wurden zu einem offenen, fließenden Wohnraum zusammengeführt."
+[moreReferences]
+other = "Weitere Referenzen"
+
+[allReferences]
+other = "Alle Referenzen ansehen"
 
 [copyright]
 other = "© alma:s Architekten"

@@ -176,8 +176,11 @@ other = "إعدادات ملفات تعريف الارتباط"
 [cookiePrivacyLink]
 other = "سياسة الخصوصية"
 
-[w278Teaser]
-other = "تحويل شقة من سبعينيات القرن الماضي – جُمع المطبخ وغرفة الطعام وغرفة المعيشة في فضاء معيشي واحد مفتوح ومنساب."
+[moreReferences]
+other = "مراجع أخرى"
+
+[allReferences]
+other = "عرض جميع المراجع"
 
 [copyright]
 other = "© alma:s Architekten"

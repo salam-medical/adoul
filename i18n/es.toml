@@ -176,8 +176,11 @@ other = "Configuración de cookies"
 [cookiePrivacyLink]
 other = "política de privacidad"
 
-[w278Teaser]
-other = "Reforma de un piso de los años setenta: la cocina, el comedor y el salón se unieron en un espacio abierto y fluido."
+[moreReferences]
+other = "Más referencias"
+
+[allReferences]
+other = "Ver todas las referencias"
 
 [copyright]
 other = "© alma:s Architekten"
