@@ -8,10 +8,10 @@
     es: "VfA Hessen – Asociación de Arquitectos Independientes"
     ar: "VfA هيسن – رابطة المعماريين المستقلين"
   text:
-    de: "Der Berufsverband für freischaffend tätige Architektinnen und Architekten in Hessen – unabhängig von Bauindustrie und Investoren, allein den Interessen der Bauherren verpflichtet."
-    en: "The professional association of independent architects in Hesse – free from ties to the construction industry and investors, committed solely to the interests of the client."
-    es: "La asociación profesional de arquitectos independientes en Hesse: sin vínculos con la industria de la construcción ni con inversores, comprometida únicamente con los intereses del cliente."
-    ar: "الرابطة المهنية للمعماريين المستقلين في ولاية هيسن – مستقلة عن صناعة البناء والمستثمرين، وملتزمة فقط بمصالح المالك."
+    de: "Der Berufsverband für freischaffend tätige Architektinnen und Architekten in Hessen."
+    en: "The professional association of independent architects in Hesse."
+    es: "La asociación profesional de arquitectos independientes en Hesse."
+    ar: "الرابطة المهنية للمعماريين المستقلين في ولاية هيسن."
 - key: baukultur
   logo: /img/memberships/aktiv-fuer-baukultur.png
   fullbleed: true   # Banner hat eigenen Hintergrund – kein weißer Rahmen
