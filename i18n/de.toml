@@ -7,9 +7,6 @@ other = "Architekturbüro in Frankfurt am Main · Bauen im Bestand · Umbau · S
 [brandTagline]
 other = "Architekt für private Bauherren, Investoren und Bauträger"
 
-[discoverServices]
-other = "Unsere Leistungen"
-
 [aboutUs]
 other = "Über uns"
 
@@ -193,3 +190,12 @@ other = "Die gesuchte Seite existiert nicht oder wurde verschoben."
 
 [backHome]
 other = "Zur Startseite"
+
+[memberships]
+other = "Mitgliedschaften"
+
+[memberOf]
+other = "Mitglied in"
+
+[membershipsIntro]
+other = "Über unser Büro hinaus engagieren wir uns in Verbänden für gute Architektur und Baukultur."

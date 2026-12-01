@@ -7,9 +7,6 @@ other = "Estudio de arquitectura en Fráncfort del Meno · Construcción en edif
 [brandTagline]
 other = "Arquitectos para particulares, inversores y promotores inmobiliarios"
 
-[discoverServices]
-other = "Nuestros servicios"
-
 [aboutUs]
 other = "Sobre nosotros"
 
@@ -193,3 +190,12 @@ other = "La página que buscas no existe o ha sido movida."
 
 [backHome]
 other = "Volver a la página de inicio"
+
+[memberships]
+other = "Membresías"
+
+[memberOf]
+other = "Miembro de"
+
+[membershipsIntro]
+other = "Más allá de nuestro estudio, participamos en asociaciones comprometidas con la buena arquitectura y la cultura de la construcción."

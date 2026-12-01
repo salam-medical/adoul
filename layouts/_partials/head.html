@@ -102,6 +102,9 @@
     "Arztpraxen" "Kanzleien" "Gewerbeflächen" "Garage" "Wintergarten" "Wohnraumerweiterung")
   "sameAs" (slice site.Params.instagram site.Params.linkedin site.Params.facebook)
 }}
+{{- $members := slice }}
+{{- range site.Data.memberships }}{{ $members = $members | append (dict "@type" "Organization" "name" (index .name site.Language.Lang | default .name.de) "url" .url) }}{{ end }}
+{{- with $members }}{{ $schema = merge $schema (dict "memberOf" .) }}{{ end }}
 {{- with $offers }}
 {{- $schema = merge $schema (dict "hasOfferCatalog" (dict "@type" "OfferCatalog" "name" $servicesPage.Title "itemListElement" .)) }}
 {{- end }}

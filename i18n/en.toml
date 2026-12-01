@@ -7,9 +7,6 @@ other = "Architecture studio in Frankfurt am Main · Building within existing st
 [brandTagline]
 other = "Architect for private clients, investors and property developers"
 
-[discoverServices]
-other = "Our services"
-
 [aboutUs]
 other = "About us"
 
@@ -193,3 +190,12 @@ other = "The page you are looking for does not exist or has been moved."
 
 [backHome]
 other = "Back to the homepage"
+
+[memberships]
+other = "Memberships"
+
+[memberOf]
+other = "Member of"
+
+[membershipsIntro]
+other = "Beyond our studio, we are involved in associations that stand for good architecture and building culture."

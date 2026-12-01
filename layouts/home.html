@@ -31,7 +31,6 @@
     <p class="eyebrow">alma:s Architekten</p>
     <h2>{{ .Params.welcomeTitle }}</h2>
     <p class="lead">{{ .Params.welcomeText }}</p>
-    {{ with index (where site.RegularPages "Params.translationKey" "services") 0 }}<a class="btn" href="{{ .RelPermalink }}">{{ i18n "discoverServices" }}</a>{{ end }}
   </div>
   <div class="split-media reveal">
     <img src="{{ "img/office.webp" | relURL }}" alt="alma:s Architekten Studio, Frankfurt am Main" loading="lazy">

@@ -51,5 +51,24 @@
   </div>
 </section>
 
+<section class="memberships" id="mitgliedschaften">
+  <div class="section-head reveal">
+    <p class="eyebrow">{{ i18n "memberships" }}</p>
+    <h2>{{ i18n "memberOf" }}</h2>
+    <p class="section-sub">{{ i18n "membershipsIntro" }}</p>
+  </div>
+  <div class="memberships-grid">
+    {{ range site.Data.memberships }}
+    {{ $lang := site.Language.Lang }}
+    {{ $name := index .name $lang | default .name.de }}
+    <a class="membership-card reveal" href="{{ .url }}" target="_blank" rel="noopener">
+      <span class="membership-logo{{ if .fullbleed }} fullbleed{{ end }}"><img src="{{ .logo | relURL }}" alt="{{ $name }}" loading="lazy"></span>
+      <h3>{{ $name }}</h3>
+      <p>{{ index .text $lang | default .text.de }}</p>
+    </a>
+    {{ end }}
+  </div>
+</section>
+
 {{ partial "ig-marquee.html" . }}
 {{ partial "cta.html" . }}

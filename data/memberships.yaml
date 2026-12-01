@@ -1,0 +1,28 @@
+# Verbandsmitgliedschaften – erscheinen im Footer und auf der Über-uns-Seite
+- key: vfa
+  logo: /img/memberships/vfa-hessen.jpg
+  url: https://www.vfa-hessen.de
+  name:
+    de: "VfA Hessen – Vereinigung freischaffender Architekten"
+    en: "VfA Hessen – Association of Independent Architects"
+    es: "VfA Hessen – Asociación de Arquitectos Independientes"
+    ar: "VfA هيسن – رابطة المعماريين المستقلين"
+  text:
+    de: "Der Berufsverband für freischaffend tätige Architektinnen und Architekten in Hessen – unabhängig von Bauindustrie und Investoren, allein den Interessen der Bauherren verpflichtet."
+    en: "The professional association of independent architects in Hesse – free from ties to the construction industry and investors, committed solely to the interests of the client."
+    es: "La asociación profesional de arquitectos independientes en Hesse: sin vínculos con la industria de la construcción ni con inversores, comprometida únicamente con los intereses del cliente."
+    ar: "الرابطة المهنية للمعماريين المستقلين في ولاية هيسن – مستقلة عن صناعة البناء والمستثمرين، وملتزمة فقط بمصالح المالك."
+- key: baukultur
+  logo: /img/memberships/aktiv-fuer-baukultur.png
+  fullbleed: true   # Banner hat eigenen Hintergrund – kein weißer Rahmen
+  url: https://www.bundesstiftung-baukultur.de
+  name:
+    de: "Aktiv für Baukultur – Förderverein Bundesstiftung Baukultur"
+    en: "Active for Baukultur – Friends of the Federal Foundation of Baukultur"
+    es: "Activos por la Baukultur – Asociación de amigos de la Fundación Federal de Baukultur"
+    ar: "ناشطون من أجل ثقافة البناء – جمعية أصدقاء المؤسسة الاتحادية لثقافة البناء"
+  text:
+    de: "Wir setzen uns für eine hohe Qualität der gebauten Umwelt ein – für Gebäude, Straßen und Plätze, in denen Menschen gerne leben."
+    en: "We are committed to a high quality built environment – buildings, streets and squares where people enjoy living."
+    es: "Nos comprometemos con un entorno construido de alta calidad: edificios, calles y plazas donde a la gente le guste vivir."
+    ar: "نلتزم بجودة عالية للبيئة المبنية – مبانٍ وشوارع وساحات يحب الناس العيش فيها."

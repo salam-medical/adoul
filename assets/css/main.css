@@ -556,6 +556,28 @@ a.project-card:hover .project-card-media img { transform: scale(1.06); }
 }
 .footer-bottom a { color: var(--taupe); }
 .footer-bottom a:hover { color: var(--cream); }
+.footer-memberships {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 0 var(--pad) 2.2rem;
+  display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 2rem;
+}
+.footer-memberships h4 { text-transform: uppercase; letter-spacing: .18em; font-size: .72rem; color: var(--taupe); font-family: var(--sans); font-weight: 400; }
+.membership-logos { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; }
+.membership-logos a { display: flex; align-items: center; height: 64px; padding: 8px 14px; background: #fff; transition: opacity .3s; }
+.membership-logos a:hover { opacity: .85; }
+.membership-logos img { height: 100%; width: auto; display: block; }
+.membership-logos .fullbleed a { padding: 0; }
+
+/* ---------- memberships (about) ---------- */
+.memberships { padding: clamp(4rem, 9vw, 7rem) var(--pad); }
+.memberships-grid { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.4rem; }
+.membership-card { display: block; background: var(--paper); border: 1px solid rgba(0,0,0,.08); padding: 2rem; text-decoration: none; color: inherit; transition: border-color .3s; }
+.membership-card:hover { border-color: var(--accent); }
+.membership-logo { display: flex; align-items: center; justify-content: center; height: 140px; background: #fff; margin-bottom: 1.6rem; padding: 1.2rem; }
+.membership-logo img { max-height: 100%; max-width: 100%; width: auto; }
+.membership-logo.fullbleed { padding: 0; background: none; height: 180px; }
+.membership-card h3 { font-size: 1.3rem; margin-bottom: .6rem; }
+.membership-card p { color: var(--ink-soft); font-size: .95rem; }
 
 /* ---------- lightbox ---------- */
 .lightbox {
@@ -697,6 +719,8 @@ a.project-card:hover .project-card-media img { transform: scale(1.06); }
   .process-grid, .reels-grid, .directions-grid { grid-template-columns: 1fr; }
   .reel video { aspect-ratio: 4 / 5; }
   .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .memberships-grid { grid-template-columns: 1fr; }
+  .membership-logos a { height: 54px; }
   .timeline::before { display: none; }
   .timeline-step { flex-direction: column; gap: .6rem; }
 }

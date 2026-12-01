@@ -32,6 +32,15 @@
       </p>
     </div>
   </div>
+  <div class="footer-memberships">
+    <h4>{{ i18n "memberOf" }}</h4>
+    <ul class="membership-logos">
+      {{ range site.Data.memberships }}
+      {{ $name := index .name site.Language.Lang | default .name.de }}
+      <li{{ if .fullbleed }} class="fullbleed"{{ end }}><a href="{{ .url }}" target="_blank" rel="noopener" title="{{ $name }}"><img src="{{ .logo | relURL }}" alt="{{ $name }}" loading="lazy"></a></li>
+      {{ end }}
+    </ul>
+  </div>
   <div class="footer-bottom">
     <p>{{ i18n "copyright" }} {{ now.Year }} · <button type="button" class="footer-cookie-link" data-cookie-reopen>{{ i18n "cookieSettingsLink" }}</button></p>
     <p>
